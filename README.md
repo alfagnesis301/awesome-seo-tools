@@ -165,6 +165,10 @@ Fine-tune your content to resonate with search algorithms and your audience alik
 - [Hypertxt](https://hypertxt.ai) - If Perplexity, ChatGPT and Ahrefs had a baby, you'd have Hypertxt. Generate deeply-researched SEO/GEO-optimized content.
 
 - [TuxSEO](https://tuxseo.com/) - Fully automated, SEO optimized, blog creation for your business.  
+
+- [TextPulses SEO Title Checker](https://textpulses.com/tools/seo-title-checker) - Free browser-side SEO title check: character count, pixel-width truncation risk and SERP preview. No signup, text never leaves the browser.
+
+- [TextPulses Meta Description Checker](https://textpulses.com/tools/meta-description-checker) - Check meta description length, mobile truncation risk and snippet fit locally in the browser.
  
 ## Rank Tracking
 
